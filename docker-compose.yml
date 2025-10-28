@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: market-datafeed
+    env_file:
+      - .env
+    ports:
+      - "8071:8071"
+    restart: unless-stopped
